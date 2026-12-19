@@ -6,6 +6,12 @@ All notable changes to vefkit are listed here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `archive.allowSecrets`: patterns for files that are archived without a secret
+  scan, for false positives in files you cannot edit. Each run lists the files
+  that skipped the scan.
+
 ## [0.1.0] - not yet published
 
 First version. One command, `vefkit archive`.
